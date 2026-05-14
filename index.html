@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow AI</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="sidebar">
+        <h2>TaskFlow AI</h2>
+        <ul>
+            <li>Dashboard</li>
+            <li>Tasks</li>
+            <li>Analytics</li>
+            <li>Team</li>
+            <li>Settings</li>
+        </ul>
+    </div>
+
+    <div class="main-content">
+
+        <div class="topbar">
+            <h1>Productivity Dashboard</h1>
+            <button>Upgrade Pro</button>
+        </div>
+
+        <div class="stats-container">
+
+            <div class="card">
+                <h2>145</h2>
+                <p>Tasks Completed</p>
+            </div>
+
+            <div class="card">
+                <h2>12</h2>
+                <p>Projects Running</p>
+            </div>
+
+            <div class="card">
+                <h2>92%</h2>
+                <p>Productivity</p>
+            </div>
+
+        </div>
+
+        <div class="task-section">
+
+            <h2>Daily Tasks</h2>
+
+            <div class="task-input">
+                <input type="text" id="taskInput" placeholder="Enter a task">
+                <button onclick="addTask()">Add Task</button>
+            </div>
+
+            <ul id="taskList"></ul>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
